@@ -1,0 +1,92 @@
+{
+  "id": "demo",
+  "title": "DEMO REEL: what the kit can do (not the story)",
+  "lead": "demo",
+  "demo": true,
+  "shots": [
+    {
+      "id": "campus_walk",
+      "set": "campus",
+      "setOptions": { "time": "day", "capToss": true },
+      "duration": 4.5,
+      "fadeIn": 0.5,
+      "characters": [
+        {
+          "id": "me", "character": "demo", "age": "18", "outfit": "gown", "expression": "smiling",
+          "at": [0.3, 0, -3.2],
+          "moves": [ { "t": 0, "at": [0.3, 0, -3.2] }, { "t": 3.4, "at": [0.1, 0, -0.6], "ease": "out" } ],
+          "poses": [ { "t": 0, "pose": "holdItem" } ],
+          "look": [ { "t": 2.6, "at": "camera", "dur": 0.7 } ],
+          "props": { "head": "gradCap", "rightHand": "diploma" }
+        }
+      ],
+      "camera": { "keys": [
+        { "t": 0, "frame": "full", "target": "me", "angle": -18, "height": 0.2 },
+        { "t": 4.5, "frame": "cowboy", "target": "me", "angle": -12, "height": 0.1 }
+      ] },
+      "text": [
+        { "t": 0.6, "d": 3.6, "text": "PS2 Story Reels", "kicker": "Demo reel, not the story", "style": "title", "pos": "upper" }
+      ]
+    },
+    {
+      "id": "office_push",
+      "set": "office",
+      "duration": 4.5,
+      "characters": [
+        {
+          "id": "me", "character": "demo", "age": "25", "outfit": "office", "expression": "tired",
+          "at": "anchor:deskChair", "pose": "sitTyping",
+          "actions": [ { "action": "typing", "from": 0, "to": 2.4 } ],
+          "poses": [ { "t": 0, "pose": "sitTyping" }, { "t": 2.4, "pose": "sitLeanBack", "dur": 0.8 } ],
+          "look": [ { "t": 2.6, "at": "camera", "dur": 0.6 } ],
+          "expressions": [ { "t": 0, "name": "tired" }, { "t": 3.0, "name": "determined" } ]
+        }
+      ],
+      "camera": { "move": "pushIn", "target": "me", "from": "medium", "to": "closeup", "angle": -80, "ease": "inOut" },
+      "text": [
+        { "t": 0.3, "d": 3.9, "text": "Any age. Any outfit. Same face.", "style": "caption", "pos": "lower" }
+      ]
+    },
+    {
+      "id": "street_walk",
+      "set": "street",
+      "duration": 4,
+      "characters": [
+        {
+          "id": "me", "character": "demo", "age": "27", "outfit": "hoodie", "expression": "neutral",
+          "at": [-2.6, 0, 1.0],
+          "moves": [ { "t": 0, "at": [-2.6, 0, 1.0] }, { "t": 4, "at": [2.2, 0, 1.0] } ],
+          "pose": "handsInPockets"
+        }
+      ],
+      "camera": { "keys": [
+        { "t": 0, "frame": "full", "target": "me", "angle": -55, "height": 0.1, "ease": "linear" },
+        { "t": 4, "frame": "full", "target": "me", "angle": -35, "height": 0.1, "ease": "linear" }
+      ], "shake": 0.006 },
+      "text": [
+        { "t": 0.3, "d": 3.4, "text": "Walk cycles, poses, camera moves.", "style": "caption", "pos": "lower" }
+      ]
+    },
+    {
+      "id": "yard_grill",
+      "set": "yard",
+      "duration": 5,
+      "fadeOut": 0.6,
+      "characters": [
+        {
+          "id": "me", "character": "demo", "age": "30", "outfit": "linen", "expression": "smiling",
+          "at": "anchor:grill", "pose": "grill",
+          "actions": [ { "action": "grill", "from": 0, "to": 2.2 } ],
+          "poses": [ { "t": 0, "pose": "grill" }, { "t": 2.2, "pose": "standRelaxed", "dur": 0.7 } ],
+          "look": [ { "t": 0, "pitch": 18, "yaw": 0 }, { "t": 2.2, "at": "camera", "dur": 0.7 } ],
+          "props": { "rightHand": "tongs" }
+        }
+      ],
+      "camera": { "move": "orbit", "target": "me", "frame": "medium", "angle": 0, "amount": 14, "height": 0.15 },
+      "text": [
+        { "t": 0.3, "d": 2.3, "text": "Nine sets. One locked PS2 look.", "style": "caption", "pos": "lower" },
+        { "t": 2.8, "d": 2.2, "text": "Your episode 1.", "kicker": "Next", "style": "hook", "pos": "upper" }
+      ]
+    }
+  ]
+}

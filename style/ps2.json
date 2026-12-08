@@ -1,0 +1,120 @@
+{
+  "_note": "THE LOCKED LOOK. Every episode reads this file. Do not tweak it per episode: change it only on purpose, for the whole series, and re-render.",
+  "name": "ps2",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "render": {
+    "width": 432,
+    "height": 768,
+    "upscale": "soft",
+    "fov": 40
+  },
+  "post": {
+    "paletteLevels": 127,
+    "dither": 0.35,
+    "vignette": 0.32,
+    "contrast": 1.04,
+    "saturation": 1.0
+  },
+  "textures": {
+    "world": 128,
+    "faceWidth": 512,
+    "faceHeight": 256,
+    "filter": "linear"
+  },
+  "shading": {
+    "material": "lambert",
+    "smooth": true,
+    "blobShadows": true,
+    "segments": {
+      "limb": 8,
+      "body": 12,
+      "head": 18
+    },
+    "cameraFill": 0.35
+  },
+  "fog": {
+    "nearScale": 1.0,
+    "farScale": 1.0
+  },
+  "lighting": {
+    "day": {
+      "sky": "#dfe6ea",
+      "ground": "#6b6a64",
+      "hemi": 1.5,
+      "sun": "#fff4e6",
+      "sunIntensity": 1.0
+    },
+    "golden": {
+      "sky": "#ffd2a0",
+      "ground": "#5a4636",
+      "hemi": 1.3,
+      "sun": "#ffb070",
+      "sunIntensity": 1.3
+    },
+    "sunset": {
+      "sky": "#ffc69a",
+      "ground": "#4a3a5a",
+      "hemi": 1.3,
+      "sun": "#ffb070",
+      "sunIntensity": 1.4
+    },
+    "dawn": {
+      "sky": "#b8c4d6",
+      "ground": "#4d5260",
+      "hemi": 1.25,
+      "sun": "#ffd9b8",
+      "sunIntensity": 0.6
+    },
+    "night": {
+      "sky": "#5a6a9e",
+      "ground": "#202030",
+      "hemi": 0.95,
+      "sun": "#a8bcff",
+      "sunIntensity": 0.45
+    },
+    "indoor": {
+      "sky": "#f2eadc",
+      "ground": "#6a5a4a",
+      "hemi": 1.2,
+      "sun": "#fff1dc",
+      "sunIntensity": 0.6
+    },
+    "fluorescent": {
+      "sky": "#e6f0ee",
+      "ground": "#5c6462",
+      "hemi": 1.35,
+      "sun": "#f0fff8",
+      "sunIntensity": 0.45
+    }
+  },
+  "captions": {
+    "font": "Inter",
+    "weights": {
+      "caption": 800,
+      "subtitle": 600,
+      "title": 800,
+      "hook": 800,
+      "kicker": 600
+    },
+    "sizes": {
+      "caption": 66,
+      "subtitle": 52,
+      "title": 96,
+      "hook": 74,
+      "kicker": 34
+    },
+    "color": "#ffffff",
+    "accent": "#ffd27a",
+    "maxWidth": 880,
+    "safe": {
+      "top": 0.1,
+      "bottom": 0.2,
+      "side": 0.06
+    },
+    "fade": 0.25
+  }
+}

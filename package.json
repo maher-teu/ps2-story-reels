@@ -1,0 +1,19 @@
+{
+  "name": "ps2-story-reels",
+  "version": "1.0.0",
+  "description": "Make cinematic PS2-era low-poly Instagram reels with Claude Code. No paid tools.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "check": "node check.js",
+    "render": "node render.js",
+    "demo": "node render.js episodes/demo.json"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.2.8",
+    "playwright": "1.63.0",
+    "three": "0.160.0"
+  },
+  "engines": { "node": ">=18" }
+}
